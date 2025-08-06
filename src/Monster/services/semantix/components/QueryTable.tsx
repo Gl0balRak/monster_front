@@ -6,10 +6,10 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "./ui/table.tsx";
-import { Input } from "./ui/input.tsx";
-import { Button } from "./ui/button.tsx";
-import { Label } from "./ui/label.tsx";
+} from "./ui/table";
+import { Input } from "./ui/input";
+import { Button } from "./ui/button";
+import { Label } from "./ui/label";
 import {
   ChevronUp,
   ChevronDown,
@@ -18,9 +18,9 @@ import {
   Trash2,
   HelpCircle,
 } from "lucide-react";
-import { useToast } from "../hooks/use-toast.ts";
-import { cn } from "../lib/utils.ts";
-import { buildUrl, API_CONFIG } from "../config/api.ts";
+import { useToast } from "../hooks/use-toast";
+import { cn } from "../lib/utils";
+import { buildUrl, API_CONFIG } from "../config/api";
 import {
   Dialog,
   DialogContent,
@@ -28,16 +28,16 @@ import {
   DialogFooter,
   DialogHeader,
   DialogTitle,
-} from "./ui/dialog.tsx";
-import { CustomSelect } from "./ui/custom-select.tsx";
-import { CustomCheckbox } from "./ui/custom-checkbox.tsx";
-import { WhiteCheckbox } from "./ui/white-checkbox.tsx";
+} from "./ui/dialog";
+import { CustomSelect } from "./ui/custom-select";
+import { CustomCheckbox } from "./ui/custom-checkbox";
+import { WhiteCheckbox } from "./ui/white-checkbox";
 import {
   Tooltip,
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "./ui/tooltip.tsx";
+} from "./ui/tooltip";
 
 interface QueryData {
   id: number;

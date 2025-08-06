@@ -1,8 +1,8 @@
 import React from "react";
-import { Header } from "./Header.tsx";
-import { Sidebar } from "./Sidebar.tsx";
-import { PageHeader } from "./PageHeader.tsx";
-import { TabNavigation } from "./TabNavigation.tsx";
+import { Header } from "./Header";
+import { Sidebar } from "./Sidebar";
+import { PageHeader } from "./PageHeader";
+import { TabNavigation } from "./TabNavigation";
 
 interface LayoutProps {
   children: React.ReactNode;

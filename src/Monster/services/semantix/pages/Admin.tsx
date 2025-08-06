@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from "react";
-import { Button } from "../components/ui/button.tsx";
-import { Input } from "../components/ui/input.tsx";
-import { Label } from "../components/ui/label.tsx";
-import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card.tsx";
-import { useToast } from "../hooks/use-toast.ts";
+import { Button } from "../components/ui/button";
+import { Input } from "../components/ui/input";
+import { Label } from "../components/ui/label";
+import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
+import { useToast } from "../hooks/use-toast";
 import { Trash2, Plus } from "lucide-react";
-import { buildUrl, API_CONFIG } from "../config/api.ts";
-import { Toaster } from "../components/ui/toaster.tsx";
+import { buildUrl, API_CONFIG } from "../config/api";
+import { Toaster } from "../components/ui/toaster";
 import {
   Table,
   TableBody,
@@ -14,7 +14,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "../components/ui/table.tsx";
+} from "../components/ui/table";
 
 interface YandexAccount {
   id: number;

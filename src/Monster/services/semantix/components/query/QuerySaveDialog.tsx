@@ -11,7 +11,7 @@ import {
 } from "../ui/select";
 import { QueryFormData } from "../../types/query";
 import { useQueryStorage } from "../../hooks/useQueryStorage";
-import { SimpleDialog } from "./SimpleDialog.tsx";
+import { SimpleDialog } from "./SimpleDialog";
 
 interface QuerySaveDialogProps {
   open: boolean;

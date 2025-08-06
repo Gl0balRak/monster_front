@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
-import { Query, QueryFolder, QueryFormData } from "../types/query.ts";
-import { queryStorage } from "../lib/queryStorage.ts";
+import { Query, QueryFolder, QueryFormData } from "../types/query";
+import { queryStorage } from "../lib/queryStorage";
 
 export function useQueryStorage() {
   const [folders, setFolders] = useState<QueryFolder[]>([]);

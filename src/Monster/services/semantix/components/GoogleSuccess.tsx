@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { API_CONFIG, buildUrl } from "../config/api.ts";
+import { API_CONFIG, buildUrl } from "../config/api";
 
 function GoogleSuccess() {
   const navigate = useNavigate();

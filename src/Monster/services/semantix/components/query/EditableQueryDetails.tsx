@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from "react";
-import { Query, QueryFormData } from "../../types/query.ts";
-import { Button } from "../ui/button.tsx";
-import { Input } from "../ui/input.tsx";
-import { Label } from "../ui/label.tsx";
-import { Textarea } from "../ui/textarea.tsx";
-import { Badge } from "../ui/badge.tsx";
-import { Card, CardContent, CardHeader, CardTitle } from "../ui/card.tsx";
-import { CustomCheckbox } from "../ui/custom-checkbox.tsx";
-import { CustomSelect } from "../ui/custom-select.tsx";
-import { useQueryStorage } from "../../hooks/useQueryStorage.ts";
+import { Query, QueryFormData } from "../../types/query";
+import { Button } from "../ui/button";
+import { Input } from "../ui/input";
+import { Label } from "../ui/label";
+import { Textarea } from "../ui/textarea";
+import { Badge } from "../ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
+import { CustomCheckbox } from "../ui/custom-checkbox";
+import { CustomSelect } from "../ui/custom-select";
+import { useQueryStorage } from "../../hooks/useQueryStorage";
 import {
   PlayIcon,
   CalendarIcon,

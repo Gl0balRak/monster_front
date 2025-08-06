@@ -1,4 +1,4 @@
-import { Query, QueryFolder, QueryFormData } from "../types/query.ts";
+import { Query, QueryFolder, QueryFormData } from "../types/query";
 
 const STORAGE_KEY_FOLDERS = "query_folders";
 const STORAGE_KEY_QUERIES = "query_list";

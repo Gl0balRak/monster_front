@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import { Button } from "../ui/button.tsx";
-import { Input } from "../ui/input.tsx";
-import { QueryFolder, Query } from "../..//types/query.ts";
-import { useQueryStorage } from "../../hooks/useQueryStorage.ts";
+import { Button } from "../ui/button";
+import { Input } from "../ui/input";
+import { QueryFolder, Query } from "../..//types/query";
+import { useQueryStorage } from "../../hooks/useQueryStorage";
 import {
   FolderIcon,
   TrashIcon,
@@ -14,7 +14,7 @@ import {
   EyeIcon,
 } from "lucide-react";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
-import { cn } from "../../lib/utils.ts";
+import { cn } from "../../lib/utils";
 
 interface QueryFoldersProps {
   selectedFolderId?: string;
